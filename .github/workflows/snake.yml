@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile visuals
 
 on:
   schedule:
@@ -11,9 +11,9 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
-      - name: Generate contribution graph
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: Kowshik-bh18
@@ -21,7 +21,15 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Publish SVGs to output branch
+      - name: Generate 3D contribution profile
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: Kowshik-bh18
+        with:
+          output_dir: dist/profile-3d-contrib
+
+      - name: Publish profile visuals
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

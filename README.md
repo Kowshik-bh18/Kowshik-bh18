@@ -40,10 +40,10 @@ Worked on LLM/RAG-oriented application development, backend services, REST APIs 
 
 | Project | What it does |
 |---|---|
-| [KOWSHIK.OS](https://kowshik-bh-os.vercel.app/) | Personal portfolio and AI-assisted professional Q&A experience. |
-| [Kubeagent](https://github.com/Kowshik-bh18) | Exploration of agent-assisted Kubernetes and cloud-native workflows. |
-| [AI/ML Roadmap Generator](https://github.com/Kowshik-bh18/AIML_Based_Roadmap_Generator_for_Skill_Development) | Generates personalized learning and skill-development roadmaps. |
-| [Dormitory Management System](https://github.com/Kowshik-bh18/Dormitory_Management_System) | Full-stack dormitory management application built with Django. |
+| [AI/ML-Based Roadmap Generator](https://github.com/Kowshik-bh18/AIML_Based_Roadmap_Generator_for_Skill_Development) | Personalized learning roadmaps with LLM/RAG workflows, semantic embeddings and vector search. |
+| [Dormitory Management System](https://github.com/Kowshik-bh18/Dormitory_Management_System) | Django-based hostel operations platform with admissions, room management, chatrooms, chatbot support and timetable features. |
+| [Kubeagent](https://github.com/Kowshik-bh18/kubeagent) | Kubernetes operator/controller project built with Go and Kubebuilder, with CRDs and deployment manifests. |
+| [KOWSHIK.OS](https://kowshik-bh-os.vercel.app/) | Personal portfolio with an AI-assisted professional Q&A experience. |
 
 ## Technical Toolkit
 
@@ -76,6 +76,9 @@ Worked on LLM/RAG-oriented application development, backend services, REST APIs 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-303030?style=flat-square&logo=graphql&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
+![Endee](https://img.shields.io/badge/Endee-Vector_DB-6C4AB6?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-4B8BBE?style=flat-square)
 ![Scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-5B6C8F?style=flat-square)
@@ -100,16 +103,15 @@ Worked on LLM/RAG-oriented application development, backend services, REST APIs 
 - Agent orchestration, MCP, RAG evaluation and guardrails
 - Distributed systems and practical system design
 
-## GitHub Activity
+## GitHub Activity & 3D Contribution View
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kowshik-bh18&show_icons=true&hide_border=true&bg_color=0D1117&title_color=64C7B5&icon_color=E6B566&text_color=E6EDF3" />
-<img height="165" src="https://streak-stats.demolab.com?user=Kowshik-bh18&hide_border=true&background=0D1117&ring=64C7B5&fire=E6B566&currStreakLabel=64C7B5&sideLabels=E6EDF3&dates=8B949E" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kowshik-bh18&bg_color=0D1117&color=64C7B5&line=64C7B5&point=E6B566&area=true&hide_border=true" alt="GitHub activity graph" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kowshik-bh18&bg_color=0D1117&color=64C7B5&line=64C7B5&point=E6B566&area=true&hide_border=true" />
+<img width="100%" src="https://raw.githubusercontent.com/Kowshik-bh18/Kowshik-bh18/output/profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution profile" />
 
-<img width="98%" src="https://raw.githubusercontent.com/Kowshik-bh18/Kowshik-bh18/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" />
+<img width="100%" src="https://raw.githubusercontent.com/Kowshik-bh18/Kowshik-bh18/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
 
 </div>
 

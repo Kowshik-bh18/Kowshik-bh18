@@ -1,178 +1,126 @@
 <div align="center">
 
-# Hi, I'm Kowshik BH 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:101827,55:123B45,100:1B6B67&text=KOWSHIK%20B%20H&fontColor=F4F7F5&fontSize=42&fontAlignY=38&desc=Software%20%7C%20Cloud%20Automation%20%7C%20AI%20Engineering&descAlignY=60&descSize=16" width="100%" />
 
-### Backend-Focused Full Stack Developer | GenAI & RAG Systems
+### Building useful software, cloud automation and AI-powered engineering tools.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Automation+Engineer+Intern+%40+Guidewire;Backend+%26+Django+Developer;RAG+%2F+LLM+Systems+Builder;Recent+CSE+Graduate)](https://git.io/typing-svg)
+<a href="https://kowshik-bh-os.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-1B6B67?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/kowshikbh"><img src="https://img.shields.io/badge/LinkedIn-Connect-2867B2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:kowshikbh18@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-BB6B3D?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://leetcode.com/u/kbh_6281"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kowshikbh"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:kowshikbh18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/Kowshik-bh18"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://kowshikportfolio-bzevbqhpr6fuwicgjzebwe.streamlit.app/"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=Kowshik-bh18&label=Profile%20Views&color=2E9EF7&style=flat" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=Kowshik-bh18&label=PROFILE%20VIEWS&color=1B6B67&style=flat" alt="Profile views" />
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I'm a recent Computer Science graduate (CGPA 9.03) with hands-on backend engineering experience across two internships — building automation tooling in an enterprise DevOps environment and shipping GenAI/RAG-powered applications. I enjoy designing clean APIs, optimizing systems, and turning LLMs into practical, production-ready features.
+I'm a Computer Science & Engineering graduate from CMR Institute of Technology, Bengaluru (CGPA: **9.03**). I work across backend engineering, cloud-native automation and AI-enabled developer tooling.
 
-- 🔭 Currently working as an **Automation Engineer Intern @ Guidewire Software**
-- 🧠 Previously built **RAG-based GenAI applications** as an intern at Edufu Technologies (CampusPe)
-- 🌱 Deepening my knowledge of **system design, Kubernetes, and cloud-native deployment**
-- 🎯 Open to **backend / full-stack engineering roles** and impactful collaborations
-
----
+- **Currently:** Automation Engineer Intern at Guidewire, working around engineering automation and DevOps workflows.
+- **Previously:** Generative AI Intern at Edufu Technologies (CampusPe), building LLM-powered application features.
+- **Interested in:** Kubernetes, platform engineering, cloud infrastructure, agentic systems, backend architecture and developer experience.
+- **Approach:** Understand the underlying systems, automate thoughtfully, and build tools that solve real engineering problems.
 
 ## Experience
 
-**Automation Engineer Intern** — Guidewire Software · *Jun 2026 – Present*
-Built Python & Bash automation for enterprise workflows; worked across AWS, Kubernetes, CI/CD, JFrog Artifactory, and SonarQube; supported debugging, deployment, and production issues in an Agile team using Jira & Confluence.
+**Automation Engineer Intern — Guidewire**  
+*June 2026 – Present*
 
-**Generative AI Intern** — Edufu Technologies (CampusPe) · *Feb 2026 – May 2026*
-Built LLM/RAG-based systems end-to-end — backend services, REST APIs, and prompt engineering to improve response quality and relevance.
+Working on Python and Bash automation in an enterprise engineering environment, with exposure to AWS, Kubernetes, CI/CD workflows, JFrog Artifactory and SonarQube.
 
----
+**Generative AI Intern — Edufu Technologies (CampusPe)**  
+*February 2026 – May 2026*
 
-## Featured Projects
+Worked on LLM/RAG-oriented application development, backend services, REST APIs and prompt engineering.
 
-| Project | Stack | Highlights |
-|---|---|---|
-| **[AIML-Based Roadmap Generator](https://github.com/Kowshik-bh18/AIML_Based_Roadmap_Generator_for_Skill_Development)** | Django · LLM · RAG · Pandas · NumPy | AI-driven, personalized skill-development roadmaps with real-time RAG-based recommendations |
-| **[Dormitory Management System](https://github.com/Kowshik-bh18/Dormitory_Management_System)** | Django · JavaScript · SQLite | Full-stack CRUD system with an integrated AI chatbot for user support |
+## Selected Projects
 
----
+| Project | What it does |
+|---|---|
+| [KOWSHIK.OS](https://kowshik-bh-os.vercel.app/) | Personal portfolio and AI-assisted professional Q&A experience. |
+| [Kubeagent](https://github.com/Kowshik-bh18) | Exploration of agent-assisted Kubernetes and cloud-native workflows. |
+| [AI/ML Roadmap Generator](https://github.com/Kowshik-bh18/AIML_Based_Roadmap_Generator_for_Skill_Development) | Generates personalized learning and skill-development roadmaps. |
+| [Dormitory Management System](https://github.com/Kowshik-bh18/Dormitory_Management_System) | Full-stack dormitory management application built with Django. |
 
-## Tech Stack
+## Technical Toolkit
 
-**Languages & Backend**
+**Languages & Backend**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**Frontend**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+**Cloud, Infrastructure & DevOps**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-**Databases**
+**Data & Storage**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
 
-**AI / GenAI**
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+**AI & Agent Engineering**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-303030?style=flat-square&logo=graphql&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit_learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![LLM](https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat-square&logo=databricks&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-5B6C8F?style=flat-square)
 
-**Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+**Frontend & Tools**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
+## Certifications
 
-## Currently Exploring
+- **Certified Kubernetes Administrator (CKA)**
+- **Certified Kubernetes Application Developer (CKAD)**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Currently Deepening
 
-**Deepening**
-- System Design & Scalable Architecture
-- Kubernetes & Container Orchestration
-- Advanced RAG Pipelines & Vector Search
+- Kubernetes internals, networking, scheduling and workload security
+- AWS, EKS and infrastructure-as-code with Terraform
+- Platform engineering and internal developer platforms
+- Agent orchestration, MCP, RAG evaluation and guardrails
+- Distributed systems and practical system design
 
-</td>
-<td width="50%" valign="top">
-
-**Curious About**
-- Multi-Agent LLM Workflows
-- Cloud-Native CI/CD Practices
-- Developer Tooling & DX
-
-</td>
-</tr>
-</table>
-
----
-
-## Beyond the Code
-
-<table>
-<tr>
-<td width="33%" align="center">
-<img src="https://img.icons8.com/color/96/cricket.png" width="55"/><br/>
-<b>Cricket</b>
-</td>
-<td width="33%" align="center">
-<img src="https://img.icons8.com/color/96/sports-mode.png" width="55"/><br/>
-<b>Kabaddi</b>
-</td>
-<td width="33%" align="center">
-<img src="https://img.icons8.com/color/96/book-shelf.png" width="55"/><br/>
-<b>Tech Blogs</b>
-</td>
-</tr>
-</table>
-
-> 🐞 **Fun fact:** I treat every bug like a puzzle — the messier the traceback, the more satisfying the fix.
+## GitHub Activity
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Kowshik-bh18&show_icons=true&hide_border=true&bg_color=0D1117&title_color=64C7B5&icon_color=E6B566&text_color=E6EDF3" />
+<img height="165" src="https://streak-stats.demolab.com?user=Kowshik-bh18&hide_border=true&background=0D1117&ring=64C7B5&fire=E6B566&currStreakLabel=64C7B5&sideLabels=E6EDF3&dates=8B949E" />
 
-</div>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kowshik-bh18&bg_color=0D1117&color=64C7B5&line=64C7B5&point=E6B566&area=true&hide_border=true" />
 
----
+<img width="98%" src="https://raw.githubusercontent.com/Kowshik-bh18/Kowshik-bh18/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" />
 
-## GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Kowshik-bh18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://streak-stats.demolab.com?user=Kowshik-bh18&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kowshik-bh18&bg_color=0D1117&color=2E9EF7&line=2E9EF7&point=FFFFFF&area=true&hide_border=true&theme=tokyo-night" width="98%"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Kowshik-bh18&theme=tokyonight&no-frame=true&row=1&column=6" width="98%"/>
-
-</div>
-
-<!--
-  Contribution snake — requires a one-time GitHub Actions setup (Platane/snk) on your profile repo.
-  Once set up, it renders an animated snake eating your contribution graph.
--->
-<div align="center">
-<img src="https://raw.githubusercontent.com/Kowshik-bh18/Kowshik-bh18/output/github-contribution-grid-snake-dark.svg" width="98%"/>
 </div>
 
 ---
 
 <div align="center">
 
-**Education:** B.E. in Computer Science & Engineering, CMR Institute of Technology, Bengaluru (2022 – 2026, Graduated) · CGPA 9.03
+**B.E. Computer Science & Engineering · CMR Institute of Technology, Bengaluru · 2022–2026**
 
-*Open to internships, full-time backend/full-stack roles, and interesting collaborations.*
+*Learning deeply. Building consistently. Improving the systems around me.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:101827,55:123B45,100:1B6B67" width="100%" />
 
 </div>
